@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 4185600,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "link_idol_ed3-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "link_idol_ed3-002.usm.bytes"
+    }
+  ]
+}
