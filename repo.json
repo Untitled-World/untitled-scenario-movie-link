@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-scenario-movie-link/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-scenario-movie-link/",
-  "status": "planned"
+  "status": "ready"
 }

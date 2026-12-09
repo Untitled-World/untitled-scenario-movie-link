@@ -1,0 +1,39 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 11779168,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "link_leoneed_bud-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "link_leoneed_bud-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "link_leoneed_bud-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "link_leoneed_bud-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "link_leoneed_bud-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "link_leoneed_bud-006.usm.bytes"
+    }
+  ]
+}
